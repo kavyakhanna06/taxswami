@@ -4,6 +4,28 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.taxswami.com"
+        }
+      ],
+      "destination": "https://taxswami.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "taxswami-lz2m.vercel.app"
+        }
+      ],
+      "destination": "https://taxswami.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/income-tax-calculater/",
       "destination": "/income-tax-calculator/",
       "permanent": true
